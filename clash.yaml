@@ -1,6 +1,14 @@
 mode: rule
 proxies:
-- name: 免费提供 · TG群组-https://t.me/node_pool · 更新 2026-12-02 15:36:48
+- name: 免费提供
+  type: socks5
+  server: subscription-notice.invalid
+  port: 1
+- name: 最近更新时间 · 2026-12-02 15:36:48
+  type: socks5
+  server: subscription-notice.invalid
+  port: 1
+- name: TG群组 · https://t.me/node_pool
   type: socks5
   server: subscription-notice.invalid
   port: 1
@@ -8176,7 +8184,9 @@ proxy-groups:
 - name: auto
   type: select
   proxies:
-  - 免费提供 · TG群组-https://t.me/node_pool · 更新 2026-12-02 15:36:48
+  - 免费提供
+  - 最近更新时间 · 2026-12-02 15:36:48
+  - TG群组 · https://t.me/node_pool
   - JP-VMESS-01
   - TW-ANYTLS-01
   - TW-ANYTLS-02

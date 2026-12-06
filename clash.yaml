@@ -4,7 +4,7 @@ proxies:
   type: socks5
   server: subscription-notice.invalid
   port: 1
-- name: 最近更新时间 · 2026-12-06 08:56:50
+- name: 最近更新时间 · 2026-12-06 11:37:09
   type: socks5
   server: subscription-notice.invalid
   port: 1
@@ -590,6 +590,13 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
+- name: UN-SS-02
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: IT-SS-05
   type: ss
   server: 202.50.253.81
@@ -611,13 +618,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-06
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US-HTTP-15
   type: http
   server: 129.153.93.183
@@ -646,7 +646,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-07
+- name: IT-SS-06
   type: ss
   server: 202.50.253.45
   port: 19999
@@ -728,14 +728,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-08
+- name: IT-SS-07
   type: ss
   server: 202.50.253.90
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-09
+- name: IT-SS-08
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -804,6 +804,13 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: UN-SS-03
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US-HTTP-26
   type: http
   server: 138.199.35.216
@@ -813,13 +820,6 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-10
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: DE-HTTP-11
   type: http
   server: 213.109.163.119
@@ -873,14 +873,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-11
+- name: IT-SS-09
   type: ss
   server: 202.50.253.90
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-12
+- name: UN-SS-04
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -955,7 +955,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-13
+- name: IT-SS-10
   type: ss
   server: 202.50.253.54
   port: 19999
@@ -976,14 +976,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-14
+- name: IT-SS-11
   type: ss
   server: 202.50.253.99
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-15
+- name: IT-SS-12
   type: ss
   server: 202.50.253.72
   port: 19999
@@ -1005,7 +1005,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-16
+- name: IT-SS-13
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -1129,7 +1129,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-17
+- name: IT-SS-14
   type: ss
   server: 202.50.253.72
   port: 19999
@@ -1280,7 +1280,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-18
+- name: IT-SS-15
   type: ss
   server: 202.50.253.45
   port: 19999
@@ -1392,14 +1392,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-19
+- name: IT-SS-16
   type: ss
   server: 202.50.253.36
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-20
+- name: IT-SS-17
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -1428,14 +1428,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-21
+- name: IT-SS-18
   type: ss
   server: 202.50.253.36
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-22
+- name: IT-SS-19
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -1456,7 +1456,7 @@ proxies:
   reality-opts:
     public-key: RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo
     short-id: 124d6c010d03e1af
-- name: IT-SS-23
+- name: IT-SS-20
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -1477,7 +1477,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-24
+- name: IT-SS-21
   type: ss
   server: 202.50.253.54
   port: 19999
@@ -1491,7 +1491,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-25
+- name: UN-SS-05
   type: ss
   server: 202.50.253.45
   port: 19999
@@ -1592,7 +1592,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-26
+- name: IT-SS-22
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -1613,7 +1613,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-27
+- name: IT-SS-23
   type: ss
   server: 202.50.253.54
   port: 19999
@@ -1628,7 +1628,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-28
+- name: IT-SS-24
   type: ss
   server: 202.50.253.54
   port: 19999
@@ -1657,7 +1657,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-29
+- name: IT-SS-25
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -1680,14 +1680,14 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-30
+- name: IT-SS-26
   type: ss
   server: 202.50.253.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-31
+- name: IT-SS-27
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -1720,7 +1720,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-32
+- name: IT-SS-28
   type: ss
   server: 202.50.253.45
   port: 19999
@@ -1787,7 +1787,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-33
+- name: IT-SS-29
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -1823,7 +1823,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-34
+- name: IT-SS-30
   type: ss
   server: 202.50.253.72
   port: 19999
@@ -1899,7 +1899,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-35
+- name: IT-SS-31
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -1922,7 +1922,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-36
+- name: IT-SS-32
   type: ss
   server: 202.50.253.27
   port: 19999
@@ -1938,7 +1938,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-37
+- name: IT-SS-33
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -1976,7 +1976,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-38
+- name: IT-SS-34
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -2042,21 +2042,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-39
+- name: IT-SS-35
   type: ss
   server: 202.50.253.72
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-40
+- name: IT-SS-36
   type: ss
   server: 202.50.253.63
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-41
+- name: IT-SS-37
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -2103,21 +2103,21 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-42
+- name: IT-SS-38
   type: ss
   server: 202.50.253.72
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-43
+- name: IT-SS-39
   type: ss
   server: 202.50.253.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-44
+- name: IT-SS-40
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -2213,14 +2213,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-45
+- name: IT-SS-41
   type: ss
   server: 202.50.253.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-46
+- name: IT-SS-42
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -2241,7 +2241,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-47
+- name: IT-SS-43
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -2263,7 +2263,7 @@ proxies:
   password: 2902c46c8493
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: IT-SS-48
+- name: IT-SS-44
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -2284,7 +2284,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-49
+- name: IT-SS-45
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -2334,21 +2334,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-50
+- name: IT-SS-46
   type: ss
   server: 202.50.253.63
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-51
+- name: IT-SS-47
   type: ss
   server: 202.50.253.99
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-52
+- name: IT-SS-48
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -2381,7 +2381,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-53
+- name: IT-SS-49
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -2432,7 +2432,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-54
+- name: IT-SS-50
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -2509,7 +2509,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-55
+- name: IT-SS-51
   type: ss
   server: 202.50.253.45
   port: 19999
@@ -2523,7 +2523,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-56
+- name: IT-SS-52
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -2552,6 +2552,13 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: UN-SS-06
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: NL-HTTP-64
   type: http
   server: 84.17.47.125
@@ -2559,13 +2566,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-57
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: RO-HTTP-50
   type: http
   server: 193.176.84.23
@@ -2575,14 +2575,14 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-58
+- name: IT-SS-53
   type: ss
   server: 202.50.253.54
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-59
+- name: IT-SS-54
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -2699,7 +2699,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-60
+- name: IT-SS-55
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -2737,7 +2737,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-61
+- name: IT-SS-56
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -2781,7 +2781,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-62
+- name: IT-SS-57
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -2817,21 +2817,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-63
+- name: IT-SS-58
   type: ss
   server: 202.50.253.36
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-64
+- name: IT-SS-59
   type: ss
   server: 202.50.253.54
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-65
+- name: IT-SS-60
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -3005,7 +3005,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-66
+- name: IT-SS-61
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -3069,14 +3069,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-67
+- name: IT-SS-62
   type: ss
   server: 202.50.253.81
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-68
+- name: IT-SS-63
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -3108,7 +3108,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-69
+- name: IT-SS-64
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -3139,7 +3139,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-70
+- name: IT-SS-65
   type: ss
   server: 202.50.253.54
   port: 19999
@@ -3200,7 +3200,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-71
+- name: IT-SS-66
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -3250,14 +3250,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-72
+- name: IT-SS-67
   type: ss
   server: 202.50.253.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-73
+- name: IT-SS-68
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -3383,7 +3383,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-74
+- name: IT-SS-69
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -3446,7 +3446,7 @@ proxies:
   tls: true
   sni: www.bing.com
   skip-cert-verify: true
-- name: IT-SS-75
+- name: IT-SS-70
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -3469,7 +3469,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-76
+- name: IT-SS-71
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -3497,7 +3497,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-77
+- name: IT-SS-72
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -3519,7 +3519,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-78
+- name: IT-SS-73
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -3555,7 +3555,14 @@ proxies:
   tls: true
   sni: www.bing.com
   skip-cert-verify: true
-- name: IT-SS-79
+- name: UN-SS-07
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-SS-74
   type: ss
   server: 202.50.253.72
   port: 19999
@@ -3577,13 +3584,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-80
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: RO-HTTP-97
   type: http
   server: 193.176.84.22
@@ -3600,7 +3600,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-81
+- name: IT-SS-75
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -3637,28 +3637,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-82
+- name: IT-SS-76
   type: ss
   server: 202.50.253.36
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-83
+- name: IT-SS-77
   type: ss
   server: 202.50.253.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-84
+- name: IT-SS-78
   type: ss
   server: 202.50.253.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-85
+- name: IT-SS-79
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -3687,7 +3687,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-86
+- name: IT-SS-80
   type: ss
   server: 202.50.253.54
   port: 19999
@@ -3737,7 +3737,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-87
+- name: IT-SS-81
   type: ss
   server: 202.50.253.72
   port: 19999
@@ -3759,7 +3759,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-88
+- name: IT-SS-82
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -3867,7 +3867,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-89
+- name: IT-SS-83
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -4037,6 +4037,13 @@ proxies:
   client-fingerprint: chrome
   path: /
   host: edg-2oo.pages.dev
+- name: UN-SS-08
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: RO-HTTP-119
   type: http
   server: 193.176.84.33
@@ -4051,13 +4058,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-90
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US-HTTP-117
   type: http
   server: 138.199.35.214
@@ -4067,7 +4067,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-91
+- name: IT-SS-84
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -4259,7 +4259,7 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: IT-SS-92
+- name: IT-SS-85
   type: ss
   server: 202.50.253.54
   port: 19999
@@ -4274,7 +4274,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-93
+- name: IT-SS-86
   type: ss
   server: 202.50.253.54
   port: 19999
@@ -4289,7 +4289,7 @@ proxies:
   tls: true
   sni: www.bing.com
   skip-cert-verify: true
-- name: IT-SS-94
+- name: IT-SS-87
   type: ss
   server: 202.50.253.45
   port: 19999
@@ -4374,14 +4374,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-95
+- name: IT-SS-88
   type: ss
   server: 202.50.253.63
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-96
+- name: IT-SS-89
   type: ss
   server: 202.50.253.72
   port: 19999
@@ -4435,7 +4435,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-97
+- name: IT-SS-90
   type: ss
   server: 202.50.253.72
   port: 19999
@@ -4457,14 +4457,14 @@ proxies:
   tls: true
   sni: www.bing.com
   skip-cert-verify: true
-- name: IT-SS-98
+- name: IT-SS-91
   type: ss
   server: 202.50.253.72
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-99
+- name: IT-SS-92
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -4479,14 +4479,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-100
+- name: IT-SS-93
   type: ss
   server: 202.50.253.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-101
+- name: IT-SS-94
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -4516,7 +4516,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-102
+- name: IT-SS-95
   type: ss
   server: 202.50.253.45
   port: 19999
@@ -4530,7 +4530,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-103
+- name: IT-SS-96
   type: ss
   server: 202.50.253.27
   port: 19999
@@ -4567,7 +4567,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-104
+- name: IT-SS-97
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -4583,7 +4583,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-105
+- name: IT-SS-98
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -4613,21 +4613,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-106
+- name: IT-SS-99
   type: ss
   server: 202.50.253.99
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-107
+- name: IT-SS-100
   type: ss
   server: 202.50.253.99
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-108
+- name: IT-SS-101
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -4673,7 +4673,7 @@ proxies:
   tls: true
   sni: www.bing.com
   skip-cert-verify: true
-- name: IT-SS-109
+- name: IT-SS-102
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -4810,14 +4810,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-110
+- name: IT-SS-103
   type: ss
   server: 202.50.253.54
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-111
+- name: IT-SS-104
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -4869,6 +4869,13 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: UN-SS-09
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: RO-HTTP-147
   type: http
   server: 193.176.84.23
@@ -4877,13 +4884,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-112
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: NL-HTTP-139
   type: http
   server: 51.158.243.91
@@ -4929,7 +4929,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-113
+- name: IT-SS-105
   type: ss
   server: 202.50.253.27
   port: 19999
@@ -4951,7 +4951,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-114
+- name: IT-SS-106
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -4974,7 +4974,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-115
+- name: IT-SS-107
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -5019,14 +5019,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-116
+- name: IT-SS-108
   type: ss
   server: 202.50.253.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-117
+- name: IT-SS-109
   type: ss
   server: 202.50.253.54
   port: 19999
@@ -5085,14 +5085,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-118
+- name: IT-SS-110
   type: ss
   server: 202.50.253.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-119
+- name: IT-SS-111
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -5137,7 +5137,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-120
+- name: IT-SS-112
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -5208,7 +5208,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-121
+- name: IT-SS-113
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -5453,7 +5453,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: IT-SS-122
+- name: IT-SS-114
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -8203,7 +8203,7 @@ proxies:
   reality-opts:
     public-key: iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM
     short-id: 8723d5f85a95359d
-- name: IT-SS-123
+- name: IT-SS-115
   type: ss
   server: 202.50.253.72
   port: 19999
@@ -8435,7 +8435,7 @@ proxy-groups:
   type: select
   proxies:
   - 免费提供
-  - 最近更新时间 · 2026-12-06 08:56:50
+  - 最近更新时间 · 2026-12-06 11:37:09
   - TG群组 · https://t.me/node_pool
   - TW-ANYTLS-01
   - TW-ANYTLS-02
@@ -8511,15 +8511,15 @@ proxy-groups:
   - US-ANYTLS-03
   - NL-HTTP-10
   - NL-HTTP-11
+  - UN-SS-02
   - IT-SS-05
   - NL-HTTP-12
   - NL-HTTP-13
-  - IT-SS-06
   - US-HTTP-15
   - CH-HTTP-01
   - CZ-HTTP-01
   - US-HTTP-16
-  - IT-SS-07
+  - IT-SS-06
   - US-HTTP-17
   - NL-HTTP-14
   - US-HTTP-18
@@ -8530,8 +8530,8 @@ proxy-groups:
   - FR-HTTP-02
   - US-HTTP-22
   - NL-HTTP-15
+  - IT-SS-07
   - IT-SS-08
-  - IT-SS-09
   - DE-HTTP-09
   - FR-HTTP-03
   - US-HTTP-23
@@ -8540,8 +8540,8 @@ proxy-groups:
   - US-HTTP-25
   - DE-HTTP-10
   - FR-HTTP-04
+  - UN-SS-03
   - US-HTTP-26
-  - IT-SS-10
   - DE-HTTP-11
   - US-HTTP-27
   - US-HTTP-28
@@ -8549,8 +8549,8 @@ proxy-groups:
   - US-HTTP-30
   - NL-HTTP-16
   - NL-HTTP-17
-  - IT-SS-11
-  - IT-SS-12
+  - IT-SS-09
+  - UN-SS-04
   - US-HTTP-31
   - NL-HTTP-18
   - AT-HTTP-01
@@ -8560,14 +8560,14 @@ proxy-groups:
   - US-HTTP-34
   - US-HTTP-35
   - NL-HTTP-20
-  - IT-SS-13
+  - IT-SS-10
   - US-HTTP-36
   - DE-HTTP-12
-  - IT-SS-14
-  - IT-SS-15
+  - IT-SS-11
+  - IT-SS-12
   - NL-HTTP-21
   - DE-HTTP-13
-  - IT-SS-16
+  - IT-SS-13
   - US-HTTP-37
   - US-HTTP-38
   - GB-HTTP-02
@@ -8583,7 +8583,7 @@ proxy-groups:
   - US-HTTP-45
   - NL-HTTP-23
   - NL-HTTP-24
-  - IT-SS-17
+  - IT-SS-14
   - JP-SS-01
   - NL-HTTP-25
   - NL-HTTP-26
@@ -8603,7 +8603,7 @@ proxy-groups:
   - NL-HTTP-30
   - US-HTTP-54
   - DE-HTTP-14
-  - IT-SS-18
+  - IT-SS-15
   - DE-HTTP-15
   - US-HTTP-55
   - NL-HTTP-31
@@ -8618,20 +8618,20 @@ proxy-groups:
   - RO-HTTP-04
   - US-HTTP-60
   - US-HTTP-61
-  - IT-SS-19
-  - IT-SS-20
+  - IT-SS-16
+  - IT-SS-17
   - NL-HTTP-34
   - DE-HTTP-16
   - RO-HTTP-05
-  - IT-SS-21
-  - IT-SS-22
+  - IT-SS-18
+  - IT-SS-19
   - DE-VLESS-01
-  - IT-SS-23
+  - IT-SS-20
   - NL-HTTP-35
   - NL-HTTP-36
-  - IT-SS-24
+  - IT-SS-21
   - RO-HTTP-06
-  - IT-SS-25
+  - UN-SS-05
   - NL-HTTP-37
   - US-HTTP-62
   - RO-HTTP-07
@@ -8644,24 +8644,24 @@ proxy-groups:
   - RO-HTTP-09
   - RS-HTTP-02
   - US-HTTP-67
-  - IT-SS-26
+  - IT-SS-22
   - NL-HTTP-39
   - US-HTTP-68
-  - IT-SS-27
+  - IT-SS-23
   - RO-HTTP-10
-  - IT-SS-28
+  - IT-SS-24
   - RO-HTTP-11
   - US-HTTP-69
   - RO-HTTP-12
-  - IT-SS-29
+  - IT-SS-25
   - US-HTTP-70
   - UN-HTTP-02
-  - IT-SS-30
-  - IT-SS-31
+  - IT-SS-26
+  - IT-SS-27
   - US-HTTP-71
   - US-HTTP-72
   - RO-HTTP-13
-  - IT-SS-32
+  - IT-SS-28
   - US-HTTP-73
   - TW-ANYTLS-14
   - NL-HTTP-40
@@ -8670,12 +8670,12 @@ proxy-groups:
   - RO-HTTP-14
   - US-HTTP-75
   - US-HTTP-76
-  - IT-SS-33
+  - IT-SS-29
   - NL-HTTP-42
   - RO-HTTP-15
   - US-ANYTLS-04
   - RO-HTTP-16
-  - IT-SS-34
+  - IT-SS-30
   - RO-HTTP-17
   - FR-HTTP-06
   - NL-HTTP-43
@@ -8685,17 +8685,17 @@ proxy-groups:
   - US-HTTP-77
   - US-HTTP-78
   - US-HTTP-79
-  - IT-SS-35
+  - IT-SS-31
   - NL-HTTP-47
   - RO-HTTP-18
-  - IT-SS-36
+  - IT-SS-32
   - US-HTTP-80
-  - IT-SS-37
+  - IT-SS-33
   - RO-HTTP-19
   - NL-HTTP-48
   - NL-HTTP-49
   - NL-HTTP-50
-  - IT-SS-38
+  - IT-SS-34
   - RU-HTTP-02
   - SE-HTTP-01
   - NL-HTTP-51
@@ -8704,17 +8704,17 @@ proxy-groups:
   - US-HTTP-82
   - RO-HTTP-20
   - RO-HTTP-21
-  - IT-SS-39
-  - IT-SS-40
-  - IT-SS-41
+  - IT-SS-35
+  - IT-SS-36
+  - IT-SS-37
   - RO-HTTP-22
   - US-HTTP-83
   - RO-HTTP-23
   - NL-HTTP-53
   - US-HTTP-84
-  - IT-SS-42
-  - IT-SS-43
-  - IT-SS-44
+  - IT-SS-38
+  - IT-SS-39
+  - IT-SS-40
   - NL-HTTP-54
   - RO-HTTP-24
   - US-HTTP-85
@@ -8727,37 +8727,37 @@ proxy-groups:
   - RO-HTTP-29
   - RO-HTTP-30
   - US-HTTP-87
-  - IT-SS-45
-  - IT-SS-46
+  - IT-SS-41
+  - IT-SS-42
   - DE-HTTP-17
   - US-HTTP-88
-  - IT-SS-47
+  - IT-SS-43
   - RO-HTTP-31
   - HK-ANYTLS-02
-  - IT-SS-48
+  - IT-SS-44
   - RO-HTTP-32
   - RO-HTTP-33
-  - IT-SS-49
+  - IT-SS-45
   - RO-HTTP-34
   - US-HTTP-89
   - RO-HTTP-35
   - RO-HTTP-36
   - RO-HTTP-37
   - RO-HTTP-38
-  - IT-SS-50
-  - IT-SS-51
-  - IT-SS-52
+  - IT-SS-46
+  - IT-SS-47
+  - IT-SS-48
   - NL-HTTP-56
   - RO-HTTP-39
   - US-HTTP-90
-  - IT-SS-53
+  - IT-SS-49
   - RO-HTTP-40
   - RO-HTTP-41
   - NL-HTTP-57
   - NL-HTTP-58
   - NL-HTTP-59
   - US-HTTP-91
-  - IT-SS-54
+  - IT-SS-50
   - RO-HTTP-42
   - RO-HTTP-43
   - NL-HTTP-60
@@ -8767,17 +8767,17 @@ proxy-groups:
   - NL-HTTP-62
   - RO-HTTP-46
   - RO-HTTP-47
-  - IT-SS-55
+  - IT-SS-51
   - DE-HTTP-18
-  - IT-SS-56
+  - IT-SS-52
   - RO-HTTP-48
   - RO-HTTP-49
   - NL-HTTP-63
+  - UN-SS-06
   - NL-HTTP-64
-  - IT-SS-57
   - RO-HTTP-50
-  - IT-SS-58
-  - IT-SS-59
+  - IT-SS-53
+  - IT-SS-54
   - RO-HTTP-51
   - US-HTTP-92
   - NL-HTTP-65
@@ -8793,25 +8793,25 @@ proxy-groups:
   - US-HTTP-94
   - US-HTTP-95
   - IT-HTTP-01
-  - IT-SS-60
+  - IT-SS-55
   - US-HTTP-96
   - US-HTTP-97
   - NL-HTTP-66
   - NL-HTTP-67
-  - IT-SS-61
+  - IT-SS-56
   - NL-HTTP-68
   - NL-HTTP-69
   - NL-HTTP-70
   - NL-HTTP-71
   - RO-HTTP-59
-  - IT-SS-62
+  - IT-SS-57
   - NL-SS-01
   - NL-HTTP-72
   - US-HTTP-98
   - DE-HTTP-19
-  - IT-SS-63
-  - IT-SS-64
-  - IT-SS-65
+  - IT-SS-58
+  - IT-SS-59
+  - IT-SS-60
   - NL-HTTP-73
   - NL-HTTP-74
   - NL-HTTP-75
@@ -8834,7 +8834,7 @@ proxy-groups:
   - US-HTTP-102
   - RO-HTTP-65
   - NL-HTTP-81
-  - IT-SS-66
+  - IT-SS-61
   - RO-HTTP-66
   - NL-HTTP-82
   - RO-HTTP-67
@@ -8843,16 +8843,16 @@ proxy-groups:
   - RO-HTTP-70
   - RO-HTTP-71
   - NL-HTTP-83
-  - IT-SS-67
-  - IT-SS-68
+  - IT-SS-62
+  - IT-SS-63
   - RO-HTTP-72
   - US-HTTP-103
   - NL-HTTP-84
-  - IT-SS-69
+  - IT-SS-64
   - RO-HTTP-73
   - RO-HTTP-74
   - US-HTTP-104
-  - IT-SS-70
+  - IT-SS-65
   - NL-HTTP-85
   - RO-HTTP-75
   - RO-HTTP-76
@@ -8860,15 +8860,15 @@ proxy-groups:
   - RO-HTTP-78
   - IE-HTTP-01
   - NL-HTTP-86
-  - IT-SS-71
+  - IT-SS-66
   - NL-HTTP-87
   - NL-HTTP-88
   - DE-HTTP-21
   - RO-HTTP-79
   - NL-HTTP-89
   - NL-HTTP-90
-  - IT-SS-72
-  - IT-SS-73
+  - IT-SS-67
+  - IT-SS-68
   - NL-HTTP-91
   - NL-HTTP-92
   - RO-HTTP-80
@@ -8884,7 +8884,7 @@ proxy-groups:
   - NL-HTTP-95
   - PL-HTTP-02
   - RO-HTTP-85
-  - IT-SS-74
+  - IT-SS-69
   - RO-HTTP-86
   - NL-HTTP-96
   - NL-HTTP-97
@@ -8892,50 +8892,50 @@ proxy-groups:
   - RO-HTTP-88
   - RO-HTTP-89
   - RO-HTTP-90
-  - IT-SS-75
+  - IT-SS-70
   - RO-HTTP-91
   - US-HTTP-107
-  - IT-SS-76
+  - IT-SS-71
   - RO-HTTP-92
   - RO-HTTP-93
   - NL-HTTP-98
-  - IT-SS-77
+  - IT-SS-72
   - US-HTTP-108
   - NL-HTTP-99
-  - IT-SS-78
+  - IT-SS-73
   - RO-HTTP-94
   - RO-HTTP-95
   - US-HTTP-109
   - RO-HTTP-96
-  - IT-SS-79
+  - UN-SS-07
+  - IT-SS-74
   - NL-HTTP-100
   - NL-HTTP-101
-  - IT-SS-80
   - RO-HTTP-97
   - US-HTTP-110
-  - IT-SS-81
+  - IT-SS-75
   - RO-HTTP-98
   - NL-HTTP-102
   - NL-HTTP-103
   - LU-HTTP-01
-  - IT-SS-82
-  - IT-SS-83
-  - IT-SS-84
-  - IT-SS-85
+  - IT-SS-76
+  - IT-SS-77
+  - IT-SS-78
+  - IT-SS-79
   - US-HTTP-111
   - NL-HTTP-104
   - DK-HTTP-01
-  - IT-SS-86
+  - IT-SS-80
   - RO-HTTP-99
   - RO-HTTP-100
   - NL-HTTP-105
   - RO-HTTP-101
   - RO-HTTP-102
   - RO-HTTP-103
-  - IT-SS-87
+  - IT-SS-81
   - US-HTTP-112
   - NL-HTTP-106
-  - IT-SS-88
+  - IT-SS-82
   - RO-HTTP-104
   - RO-HTTP-105
   - NL-HTTP-107
@@ -8949,7 +8949,7 @@ proxy-groups:
   - US-HTTP-114
   - NL-HTTP-108
   - UN-HTTP-03
-  - IT-SS-89
+  - IT-SS-83
   - RO-HTTP-111
   - US-HTTP-115
   - NL-HTTP-109
@@ -8971,11 +8971,11 @@ proxy-groups:
   - RO-HTTP-118
   - NL-HTTP-115
   - UN-VLESS-01
+  - UN-SS-08
   - RO-HTTP-119
   - RO-HTTP-120
-  - IT-SS-90
   - US-HTTP-117
-  - IT-SS-91
+  - IT-SS-84
   - US-HTTP-118
   - RO-HTTP-121
   - US-HTTP-119
@@ -9001,11 +9001,11 @@ proxy-groups:
   - US-HTTP-123
   - DE-HTTP-23
   - HK-ANYTLS-03
-  - IT-SS-92
+  - IT-SS-85
   - US-HTTP-124
-  - IT-SS-93
+  - IT-SS-86
   - RO-HTTP-129
-  - IT-SS-94
+  - IT-SS-87
   - US-HTTP-125
   - US-HTTP-126
   - RO-HTTP-130
@@ -9016,47 +9016,47 @@ proxy-groups:
   - US-HTTP-127
   - NL-HTTP-124
   - US-HTTP-128
-  - IT-SS-95
-  - IT-SS-96
+  - IT-SS-88
+  - IT-SS-89
   - DE-HTTP-24
   - SE-HTTP-02
   - US-HTTP-129
   - RO-HTTP-132
   - US-HTTP-130
   - US-HTTP-131
-  - IT-SS-97
+  - IT-SS-90
   - NL-HTTP-125
   - RO-HTTP-133
-  - IT-SS-98
-  - IT-SS-99
+  - IT-SS-91
+  - IT-SS-92
   - NL-HTTP-126
-  - IT-SS-100
-  - IT-SS-101
+  - IT-SS-93
+  - IT-SS-94
   - BE-HTTP-01
   - NL-HTTP-127
   - UN-HTTP-04
-  - IT-SS-102
+  - IT-SS-95
   - IE-HTTP-02
-  - IT-SS-103
+  - IT-SS-96
   - RO-HTTP-134
   - RO-HTTP-135
   - NL-HTTP-128
   - DE-HTTP-25
-  - IT-SS-104
+  - IT-SS-97
   - US-HTTP-132
-  - IT-SS-105
+  - IT-SS-98
   - RO-HTTP-136
   - RO-HTTP-137
   - RO-HTTP-138
-  - IT-SS-106
-  - IT-SS-107
-  - IT-SS-108
+  - IT-SS-99
+  - IT-SS-100
+  - IT-SS-101
   - HK-ANYTLS-04
   - NL-HTTP-129
   - CA-HTTP-01
   - IN-HTTP-01
   - RO-HTTP-139
-  - IT-SS-109
+  - IT-SS-102
   - NL-HTTP-130
   - NL-HTTP-131
   - NL-HTTP-132
@@ -9075,35 +9075,35 @@ proxy-groups:
   - BE-HTTP-02
   - US-HTTP-133
   - US-HTTP-134
-  - IT-SS-110
-  - IT-SS-111
+  - IT-SS-103
+  - IT-SS-104
   - RO-HTTP-145
   - NL-HTTP-137
   - RO-HTTP-146
   - US-HTTP-135
   - NL-HTTP-138
   - AT-HTTP-02
+  - UN-SS-09
   - RO-HTTP-147
-  - IT-SS-112
   - NL-HTTP-139
   - RO-HTTP-148
   - CH-HTTP-02
   - TR-VLESS-01
   - LV-HTTP-05
-  - IT-SS-113
+  - IT-SS-105
   - NL-HTTP-140
   - CZ-HTTP-02
-  - IT-SS-114
+  - IT-SS-106
   - US-HTTP-136
   - NL-HTTP-141
-  - IT-SS-115
+  - IT-SS-107
   - NL-HTTP-142
   - LV-HTTP-06
   - RO-HTTP-149
   - NL-HTTP-143
   - NL-HTTP-144
-  - IT-SS-116
-  - IT-SS-117
+  - IT-SS-108
+  - IT-SS-109
   - NL-HTTP-145
   - NL-HTTP-146
   - NL-HTTP-147
@@ -9111,14 +9111,14 @@ proxy-groups:
   - DE-HTTP-27
   - NL-HTTP-148
   - NL-HTTP-149
-  - IT-SS-118
-  - IT-SS-119
+  - IT-SS-110
+  - IT-SS-111
   - NL-HTTP-150
   - NL-HTTP-151
   - RO-HTTP-150
   - RO-HTTP-151
   - NL-HTTP-152
-  - IT-SS-120
+  - IT-SS-112
   - NL-HTTP-153
   - PL-HTTP-04
   - NL-HTTP-154
@@ -9127,7 +9127,7 @@ proxy-groups:
   - RO-HTTP-153
   - RO-HTTP-154
   - NL-HTTP-156
-  - IT-SS-121
+  - IT-SS-113
   - NL-HTTP-157
   - NL-HTTP-158
   - NL-HTTP-159
@@ -9160,7 +9160,7 @@ proxy-groups:
   - NL-HTTP-171
   - NL-HTTP-172
   - NL-HTTP-173
-  - IT-SS-122
+  - IT-SS-114
   - NL-HTTP-174
   - LV-HTTP-07
   - UN-HTTP-07
@@ -9526,7 +9526,7 @@ proxy-groups:
   - DE-HTTP-36
   - IT-HTTP-04
   - AU-VLESS-01
-  - IT-SS-123
+  - IT-SS-115
   - KR-HTTP-02
   - SG-HTTP-56
   - SG-HTTP-57

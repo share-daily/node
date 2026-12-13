@@ -4,7 +4,7 @@ proxies:
   type: socks5
   server: subscription-notice.invalid
   port: 1
-- name: 最近更新时间 · 2026-12-13 10:23:15
+- name: 最近更新时间 · 2026-12-13 14:17:11
   type: socks5
   server: subscription-notice.invalid
   port: 1
@@ -3510,6 +3510,13 @@ proxies:
   tls: true
   sni: www.bing.com
   skip-cert-verify: true
+- name: UN-SS-02
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: NL-HTTP-125
   type: http
   server: 51.159.225.196
@@ -3524,13 +3531,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-49
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US-HTTP-98
   type: http
   server: 138.199.35.206
@@ -3949,14 +3949,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-50
+- name: IT-SS-49
   type: ss
   server: 202.50.253.36
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-51
+- name: IT-SS-50
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -4095,7 +4095,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-52
+- name: IT-SS-51
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -4151,7 +4151,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-53
+- name: IT-SS-52
   type: ss
   server: 202.50.253.27
   port: 19999
@@ -4212,7 +4212,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-54
+- name: IT-SS-53
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -5035,7 +5035,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: IT-SS-55
+- name: IT-SS-54
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -5406,7 +5406,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-56
+- name: IT-SS-55
   type: ss
   server: 202.50.253.45
   port: 19999
@@ -8016,7 +8016,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-57
+- name: IT-SS-56
   type: ss
   server: 202.50.253.72
   port: 19999
@@ -8508,7 +8508,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: IT-SS-58
+- name: IT-SS-57
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -8675,7 +8675,7 @@ proxy-groups:
   type: select
   proxies:
   - 免费提供
-  - 最近更新时间 · 2026-12-13 10:23:15
+  - 最近更新时间 · 2026-12-13 14:17:11
   - TG群组 · https://t.me/node_pool
   - HK-ANYTLS-01
   - TW-ANYTLS-01
@@ -9134,9 +9134,9 @@ proxy-groups:
   - US-HTTP-96
   - US-HTTP-97
   - RO-HTTP-72
+  - UN-SS-02
   - NL-HTTP-125
   - NL-HTTP-126
-  - IT-SS-49
   - US-HTTP-98
   - RO-HTTP-73
   - RO-HTTP-74
@@ -9192,8 +9192,8 @@ proxy-groups:
   - RO-HTTP-96
   - NL-HTTP-137
   - RO-HTTP-97
+  - IT-SS-49
   - IT-SS-50
-  - IT-SS-51
   - RO-HTTP-98
   - NL-HTTP-138
   - US-HTTP-107
@@ -9211,7 +9211,7 @@ proxy-groups:
   - NL-HTTP-144
   - NL-HTTP-145
   - US-HTTP-112
-  - IT-SS-52
+  - IT-SS-51
   - US-HTTP-113
   - US-HTTP-114
   - NL-HTTP-146
@@ -9219,7 +9219,7 @@ proxy-groups:
   - RO-HTTP-102
   - US-HTTP-115
   - NL-HTTP-147
-  - IT-SS-53
+  - IT-SS-52
   - RO-HTTP-103
   - RO-HTTP-104
   - RO-HTTP-105
@@ -9227,7 +9227,7 @@ proxy-groups:
   - US-HTTP-116
   - US-HTTP-117
   - NL-HTTP-148
-  - IT-SS-54
+  - IT-SS-53
   - US-HTTP-118
   - US-HTTP-119
   - NL-HTTP-149
@@ -9337,7 +9337,7 @@ proxy-groups:
   - RO-HTTP-161
   - RO-HTTP-162
   - RO-HTTP-163
-  - IT-SS-55
+  - IT-SS-54
   - FR-HTTP-11
   - AT-HTTP-04
   - ES-HTTP-03
@@ -9387,7 +9387,7 @@ proxy-groups:
   - RO-HTTP-185
   - NL-HTTP-186
   - US-HTTP-133
-  - IT-SS-56
+  - IT-SS-55
   - NL-HTTP-187
   - DE-HTTP-29
   - RO-HTTP-186
@@ -9735,7 +9735,7 @@ proxy-groups:
   - AU-HTTP-11
   - AU-HTTP-12
   - SG-HTTP-24
-  - IT-SS-57
+  - IT-SS-56
   - SG-HTTP-25
   - PT-HTTP-03
   - NZ-HTTP-03
@@ -9803,7 +9803,7 @@ proxy-groups:
   - SG-HTTP-60
   - SG-HTTP-61
   - CA-HTTP-31
-  - IT-SS-58
+  - IT-SS-57
   - IT-HTTP-08
   - SG-HTTP-62
   - SG-HTTP-63

@@ -4,7 +4,7 @@ proxies:
   type: socks5
   server: subscription-notice.invalid
   port: 1
-- name: 最近更新时间 · 2026-12-14 15:30:35
+- name: 最近更新时间 · 2026-12-14 19:37:10
   type: socks5
   server: subscription-notice.invalid
   port: 1
@@ -2989,6 +2989,13 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
+- name: UN-SS-04
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: IT-SS-11
   type: ss
   server: 202.50.253.90
@@ -3010,13 +3017,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: ES-SS-01
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US-HTTP-88
   type: http
   server: 138.199.35.201
@@ -3156,7 +3156,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: UN-SS-04
+- name: UN-SS-05
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -3903,7 +3903,7 @@ proxies:
   tls: true
   sni: www.bing.com
   skip-cert-verify: true
-- name: UN-SS-05
+- name: UN-SS-06
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -4502,7 +4502,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: UN-SS-06
+- name: UN-SS-07
   type: ss
   server: 202.50.253.45
   port: 19999
@@ -4909,7 +4909,7 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: UN-SS-07
+- name: UN-SS-08
   type: ss
   server: leviko-it5734.shopingggg.ir
   port: 19999
@@ -4961,7 +4961,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: UN-SS-08
+- name: UN-SS-09
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -5580,7 +5580,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: UN-SS-09
+- name: UN-SS-10
   type: ss
   server: 47.250.112.63
   port: 443
@@ -7318,7 +7318,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: UN-SS-10
+- name: UN-SS-11
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -8014,7 +8014,7 @@ proxy-groups:
   type: select
   proxies:
   - 免费提供
-  - 最近更新时间 · 2026-12-14 15:30:35
+  - 最近更新时间 · 2026-12-14 19:37:10
   - TG群组 · https://t.me/node_pool
   - TW-HTTP-01
   - TW-ANYTLS-01
@@ -8402,10 +8402,10 @@ proxy-groups:
   - RO-HTTP-86
   - LV-HTTP-01
   - NL-HTTP-117
+  - UN-SS-04
   - IT-SS-11
   - RO-HTTP-87
   - DE-HTTP-21
-  - ES-SS-01
   - US-HTTP-88
   - IT-SS-12
   - RO-HTTP-88
@@ -8425,7 +8425,7 @@ proxy-groups:
   - NL-HTTP-123
   - NL-HTTP-124
   - RO-HTTP-92
-  - UN-SS-04
+  - UN-SS-05
   - RO-HTTP-93
   - NL-HTTP-125
   - NL-HTTP-126
@@ -8525,7 +8525,7 @@ proxy-groups:
   - RO-HTTP-140
   - NL-HTTP-149
   - RO-HTTP-141
-  - UN-SS-05
+  - UN-SS-06
   - NL-HTTP-150
   - UN-HTTP-06
   - NL-HTTP-151
@@ -8605,7 +8605,7 @@ proxy-groups:
   - NL-HTTP-167
   - RO-HTTP-174
   - RU-HTTP-02
-  - UN-SS-06
+  - UN-SS-07
   - RO-HTTP-175
   - US-HTTP-109
   - RO-HTTP-176
@@ -8662,14 +8662,14 @@ proxy-groups:
   - NL-HTTP-174
   - IT-SS-50
   - IT-SS-51
-  - UN-SS-07
+  - UN-SS-08
   - NL-HTTP-175
   - NL-HTTP-176
   - IT-SS-52
   - US-HTTP-112
   - NL-HTTP-177
   - NL-HTTP-178
-  - UN-SS-08
+  - UN-SS-09
   - RO-HTTP-196
   - RO-HTTP-197
   - PH-HTTP-01
@@ -8753,7 +8753,7 @@ proxy-groups:
   - US-HTTP-123
   - RO-HTTP-218
   - RO-HTTP-219
-  - UN-SS-09
+  - UN-SS-10
   - US-HTTP-124
   - US-HTTP-125
   - IT-SS-66
@@ -8989,7 +8989,7 @@ proxy-groups:
   - TW-ANYTLS-14
   - SG-HTTP-51
   - AU-HTTP-04
-  - UN-SS-10
+  - UN-SS-11
   - NL-HTTP-204
   - ES-HTTP-05
   - AU-HTTP-05

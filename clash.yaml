@@ -4,7 +4,7 @@ proxies:
   type: socks5
   server: subscription-notice.invalid
   port: 1
-- name: 最近更新时间 · 2026-12-18 12:24:50
+- name: 最近更新时间 · 2026-12-18 16:24:50
   type: socks5
   server: subscription-notice.invalid
   port: 1
@@ -5115,11 +5115,11 @@ proxies:
   password: None
 - name: UN-VMESS-43
   type: vmess
-  server: 178.93.212.150
-  port: 11371
+  server: 178.93.212.170
+  port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: raw
+  network: tcp
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -5127,11 +5127,11 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-44
   type: vmess
-  server: 178.93.212.170
-  port: 1270
+  server: 178.93.212.150
+  port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  network: raw
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -5445,8 +5445,8 @@ proxies:
   password: None
 - name: UN-VMESS-52
   type: vmess
-  server: 178.93.212.125
-  port: 1270
+  server: 178.93.212.222
+  port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
@@ -5457,8 +5457,8 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-53
   type: vmess
-  server: 178.93.212.222
-  port: 11371
+  server: 178.93.212.125
+  port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
@@ -5798,11 +5798,11 @@ proxies:
   skip-cert-verify: true
 - name: UN-VMESS-63
   type: vmess
-  server: 178.93.212.105
-  port: 11371
+  server: 178.93.212.233
+  port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: raw
+  network: tcp
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -5810,11 +5810,11 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-64
   type: vmess
-  server: 178.93.212.233
-  port: 1270
+  server: 178.93.212.105
+  port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  network: raw
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -5974,7 +5974,7 @@ proxies:
   password: None
 - name: UN-VMESS-69
   type: vmess
-  server: 178.93.212.168
+  server: 178.93.212.114
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -5986,7 +5986,7 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-70
   type: vmess
-  server: 178.93.212.114
+  server: 178.93.212.168
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -6034,11 +6034,11 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-72
   type: vmess
-  server: 178.93.212.69
+  server: 178.93.212.78
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: raw
+  network: tcp
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -6046,11 +6046,11 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-73
   type: vmess
-  server: 178.93.212.78
+  server: 178.93.212.69
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  network: raw
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -6361,7 +6361,7 @@ proxies:
   skip-cert-verify: true
 - name: UN-VMESS-82
   type: vmess
-  server: 178.93.212.168
+  server: 178.93.212.123
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -6373,7 +6373,7 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-83
   type: vmess
-  server: 178.93.212.123
+  server: 178.93.212.168
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -10526,7 +10526,7 @@ proxy-groups:
   type: select
   proxies:
   - 免费提供
-  - 最近更新时间 · 2026-12-18 12:24:50
+  - 最近更新时间 · 2026-12-18 16:24:50
   - TG群组 · https://t.me/node_pool
   - UN-SS-01
   - TW-ANYTLS-01

@@ -4,7 +4,7 @@ proxies:
   type: socks5
   server: subscription-notice.invalid
   port: 1
-- name: 最近更新时间 · 2026-12-19 05:32:11
+- name: 最近更新时间 · 2026-12-19 09:44:52
   type: socks5
   server: subscription-notice.invalid
   port: 1
@@ -1162,6 +1162,13 @@ proxies:
   alterId: 0
   cipher: auto
   host: xmfhlpy.com
+- name: UN-SS-26
+  type: ss
+  server: 178.93.212.45
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: UN-VMESS-07
   type: vmess
   server: 176.126.194.17
@@ -1174,28 +1181,21 @@ proxies:
   alterId: 0
   cipher: auto
   host: xmfhlpy.com
-- name: UN-SS-26
+- name: UN-SS-27
   type: ss
   server: 202.50.253.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: CA-SS-14
-  type: ss
-  server: 178.93.212.45
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: UN-SS-27
+- name: UN-SS-28
   type: ss
   server: 178.93.212.189
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: CA-SS-15
+- name: CA-SS-14
   type: ss
   server: 178.93.212.90
   port: 19999
@@ -1519,14 +1519,14 @@ proxies:
   alterId: 0
   cipher: auto
   host: xmfhlpy.com
-- name: UN-SS-28
+- name: UN-SS-29
   type: ss
   server: 202.50.253.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: UN-SS-29
+- name: UN-SS-30
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -1678,7 +1678,7 @@ proxies:
   tls: true
   sni: 76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com
   skip-cert-verify: true
-- name: UN-SS-30
+- name: UN-SS-31
   type: ss
   server: 158.173.18.9
   port: 19999
@@ -1687,11 +1687,11 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: UN-VMESS-22
   type: vmess
-  server: 76.9.109.17
+  server: 173.232.182.143
   port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: raw
+  network: tcp
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -1699,11 +1699,11 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-23
   type: vmess
-  server: 173.232.182.143
+  server: 76.9.109.17
   port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  network: raw
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -1731,7 +1731,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: UN-SS-31
+- name: UN-SS-32
   type: ss
   server: 151.242.31.162
   port: 19999
@@ -1831,7 +1831,7 @@ proxies:
   alterId: 0
   cipher: auto
   host: xmfhlpy.com
-- name: UN-SS-32
+- name: UN-SS-33
   type: ss
   server: 202.50.253.81
   port: 19999
@@ -2287,7 +2287,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: UN-SS-33
+- name: UN-SS-34
   type: ss
   server: 202.50.253.18
   port: 19999
@@ -2675,7 +2675,7 @@ proxies:
   alterId: 0
   cipher: auto
   host: xmfhlpy.com
-- name: UN-SS-34
+- name: UN-SS-35
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -2946,7 +2946,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: UN-SS-35
+- name: UN-SS-36
   type: ss
   server: 64.204.147.9
   port: 19999
@@ -3173,7 +3173,7 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-59
   type: vmess
-  server: 176.126.194.24
+  server: 173.232.182.150
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -3185,7 +3185,7 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-60
   type: vmess
-  server: 173.232.182.150
+  server: 176.126.194.24
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -3238,7 +3238,7 @@ proxies:
   skip-cert-verify: true
 - name: UN-VMESS-61
   type: vmess
-  server: 178.93.212.78
+  server: 178.93.212.150
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -3250,7 +3250,7 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-62
   type: vmess
-  server: 178.93.212.150
+  server: 178.93.212.78
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -4025,7 +4025,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: UN-SS-36
+- name: UN-SS-37
   type: ss
   server: 202.50.253.45
   port: 2999
@@ -4863,7 +4863,7 @@ proxies:
   alterId: 0
   cipher: auto
   host: xmfhlpy.com
-- name: UN-SS-37
+- name: UN-SS-38
   type: ss
   server: 158.173.142.9
   port: 19999
@@ -4905,18 +4905,6 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-92
   type: vmess
-  server: 178.93.212.195
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: raw
-  tls: true
-  servername: xmfhlpy.com
-  alterId: 0
-  cipher: auto
-  host: xmfhlpy.com
-- name: UN-VMESS-93
-  type: vmess
   server: 178.93.212.105
   port: 11371
   udp: true
@@ -4927,13 +4915,25 @@ proxies:
   alterId: 0
   cipher: auto
   host: xmfhlpy.com
-- name: UN-VMESS-94
+- name: UN-VMESS-93
   type: vmess
   server: 178.93.212.125
   port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  alterId: 0
+  cipher: auto
+  host: xmfhlpy.com
+- name: UN-VMESS-94
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: raw
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -5168,7 +5168,7 @@ proxies:
   alterId: 0
   cipher: auto
   host: xmfhlpy.com
-- name: UN-SS-38
+- name: UN-SS-39
   type: ss
   server: 151.242.31.171
   port: 19999
@@ -5293,11 +5293,11 @@ proxies:
   skip-cert-verify: true
 - name: UN-VMESS-103
   type: vmess
-  server: 178.93.212.233
-  port: 1270
+  server: 178.93.212.24
+  port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  network: raw
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -5305,11 +5305,11 @@ proxies:
   host: xmfhlpy.com
 - name: UN-VMESS-104
   type: vmess
-  server: 178.93.212.24
-  port: 11371
+  server: 178.93.212.233
+  port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: raw
+  network: tcp
   tls: true
   servername: xmfhlpy.com
   alterId: 0
@@ -5762,6 +5762,13 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: UN-SS-40
+  type: ss
+  server: 40.27.216.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: IT-SS-58
   type: ss
   server: 202.50.253.90
@@ -5772,13 +5779,6 @@ proxies:
 - name: IT-SS-59
   type: ss
   server: 202.50.253.81
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US-SS-17
-  type: ss
-  server: 40.27.216.9
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -6240,7 +6240,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: UN-SS-39
+- name: UN-SS-41
   type: ss
   server: 76.9.109.18
   port: 19999
@@ -8713,7 +8713,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: UN-SS-40
+- name: UN-SS-42
   type: ss
   server: 158.173.142.209
   port: 19999
@@ -13323,7 +13323,7 @@ proxy-groups:
   type: select
   proxies:
   - 免费提供
-  - 最近更新时间 · 2026-12-19 05:32:11
+  - 最近更新时间 · 2026-12-19 09:44:52
   - TG群组 · https://t.me/node_pool
   - TW-ANYTLS-01
   - TW-ANYTLS-02
@@ -13468,11 +13468,11 @@ proxy-groups:
   - HK-HTTP-05
   - UN-SS-25
   - GB-VMESS-07
-  - UN-VMESS-07
   - UN-SS-26
-  - CA-SS-14
+  - UN-VMESS-07
   - UN-SS-27
-  - CA-SS-15
+  - UN-SS-28
+  - CA-SS-14
   - UN-VMESS-08
   - SE-SS-01
   - UN-VMESS-09
@@ -13505,8 +13505,8 @@ proxy-groups:
   - UN-VMESS-18
   - NL-HTTP-01
   - UN-VMESS-19
-  - UN-SS-28
   - UN-SS-29
+  - UN-SS-30
   - US-VMESS-07
   - US-VMESS-08
   - GB-VMESS-10
@@ -13522,13 +13522,13 @@ proxy-groups:
   - DE-SS-22
   - IT-SS-02
   - FR-HTTP-01
-  - UN-SS-30
+  - UN-SS-31
   - UN-VMESS-22
   - UN-VMESS-23
   - IT-SS-03
   - NL-HTTP-05
   - DE-HTTP-03
-  - UN-SS-31
+  - UN-SS-32
   - UN-VMESS-24
   - IT-SS-04
   - IT-SS-05
@@ -13540,7 +13540,7 @@ proxy-groups:
   - IT-SS-06
   - GB-VMESS-11
   - UN-VMESS-25
-  - UN-SS-32
+  - UN-SS-33
   - GB-VMESS-12
   - UN-VMESS-26
   - US-VMESS-11
@@ -13587,7 +13587,7 @@ proxy-groups:
   - UN-HTTP-02
   - DE-SS-28
   - DE-HTTP-08
-  - UN-SS-33
+  - UN-SS-34
   - US-HTTP-07
   - NL-HTTP-12
   - NL-HTTP-13
@@ -13628,7 +13628,7 @@ proxy-groups:
   - CA-VMESS-15
   - UN-VMESS-43
   - UN-VMESS-44
-  - UN-SS-34
+  - UN-SS-35
   - CA-VMESS-16
   - US-HTTP-13
   - NL-HTTP-22
@@ -13657,7 +13657,7 @@ proxy-groups:
   - US-HTTP-19
   - US-HTTP-20
   - NL-HTTP-26
-  - UN-SS-35
+  - UN-SS-36
   - UN-VMESS-51
   - NL-HTTP-27
   - NL-HTTP-28
@@ -13772,7 +13772,7 @@ proxy-groups:
   - NL-HTTP-46
   - UN-VMESS-79
   - DE-HTTP-16
-  - UN-SS-36
+  - UN-SS-37
   - CA-VMESS-35
   - NL-HTTP-47
   - DE-HTTP-17
@@ -13869,7 +13869,7 @@ proxy-groups:
   - NL-HTTP-60
   - ES-SS-03
   - CA-VMESS-48
-  - UN-SS-37
+  - UN-SS-38
   - DE-HTTP-20
   - IT-SS-42
   - NL-HTTP-61
@@ -13901,7 +13901,7 @@ proxy-groups:
   - UN-VMESS-97
   - UN-VMESS-98
   - UN-VMESS-99
-  - UN-SS-38
+  - UN-SS-39
   - UN-VMESS-100
   - IT-SS-46
   - RO-HTTP-06
@@ -13969,9 +13969,9 @@ proxy-groups:
   - RO-HTTP-14
   - NL-HTTP-77
   - NL-HTTP-78
+  - UN-SS-40
   - IT-SS-58
   - IT-SS-59
-  - US-SS-17
   - NL-HTTP-79
   - UN-VMESS-108
   - US-HTTP-79
@@ -14029,7 +14029,7 @@ proxy-groups:
   - RO-HTTP-22
   - RS-HTTP-01
   - RO-HTTP-23
-  - UN-SS-39
+  - UN-SS-41
   - UN-VMESS-114
   - IT-SS-67
   - PL-HTTP-02
@@ -14338,7 +14338,7 @@ proxy-groups:
   - NL-HTTP-147
   - NL-HTTP-148
   - US-HTTP-130
-  - UN-SS-40
+  - UN-SS-42
   - RO-HTTP-104
   - RO-HTTP-105
   - IT-SS-116

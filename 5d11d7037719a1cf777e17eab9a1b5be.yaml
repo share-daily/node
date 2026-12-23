@@ -1,0 +1,19 @@
+# node-pool-speed-v1 ultra
+mode: rule
+proxies:
+- name: JP-SS-01
+  type: ss
+  server: www.revolverocelot.top
+  port: 45971
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: dfc2ee82-65ce-4af4-b73e-856a4a395893
+proxy-groups:
+- name: auto
+  type: select
+  proxies:
+  - JP-SS-01
+rules:
+- DOMAIN-SUFFIX,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,auto

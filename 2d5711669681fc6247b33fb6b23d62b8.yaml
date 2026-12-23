@@ -1,0 +1,51 @@
+# node-pool-speed-v1 fast
+mode: rule
+proxies:
+- name: JP-HTTP-01
+  type: http
+  server: fan.587475.xyz
+  port: 443
+  udp: true
+  tls: true
+  sni: fan.587475.xyz
+  skip-cert-verify: true
+- name: JP-HTTP-02
+  type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  udp: true
+  tls: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+- name: JP-HTTP-03
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  udp: true
+  tls: true
+  sni: fan.571589.xyz
+  skip-cert-verify: false
+  username: 'null'
+  password: 'null'
+- name: JP-HTTP-04
+  type: http
+  server: fan.587475.xyz
+  port: 443
+  udp: true
+  tls: true
+  sni: fan.587475.xyz
+  skip-cert-verify: false
+proxy-groups:
+- name: auto
+  type: select
+  proxies:
+  - JP-HTTP-01
+  - JP-HTTP-02
+  - JP-HTTP-03
+  - JP-HTTP-04
+rules:
+- DOMAIN-SUFFIX,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,auto

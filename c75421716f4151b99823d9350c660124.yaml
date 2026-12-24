@@ -1,0 +1,75 @@
+# node-pool-speed-v1 fast
+mode: rule
+proxies:
+- name: HK-SS-01
+  type: ss
+  server: hook-1.monohotel.world
+  port: 35550
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: d14d034b-7f14-4050-84a5-6781e0852f50
+- name: HK-SS-02
+  type: ss
+  server: hook-1.monohotel.world
+  port: 35552
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: d14d034b-7f14-4050-84a5-6781e0852f50
+- name: HK-SS-03
+  type: ss
+  server: auth-center.zzdy25.com
+  port: 37328
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: d14d034b-7f14-4050-84a5-6781e0852f50
+- name: HK-SS-04
+  type: ss
+  server: hiking.vaelor.world
+  port: 35557
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: d14d034b-7f14-4050-84a5-6781e0852f50
+- name: SG-SS-01
+  type: ss
+  server: meet.monohotel.world
+  port: 35346
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: d14d034b-7f14-4050-84a5-6781e0852f50
+- name: TW-SS-01
+  type: ss
+  server: case.monohotel.world
+  port: 31341
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: d14d034b-7f14-4050-84a5-6781e0852f50
+- name: HK-SS-05
+  type: ss
+  server: auth-center.zzdy25.com
+  port: 37329
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: d14d034b-7f14-4050-84a5-6781e0852f50
+- name: HK-SS-06
+  type: ss
+  server: hook-1.monohotel.world
+  port: 35551
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: d14d034b-7f14-4050-84a5-6781e0852f50
+proxy-groups:
+- name: auto
+  type: select
+  proxies:
+  - HK-SS-01
+  - HK-SS-02
+  - HK-SS-03
+  - HK-SS-04
+  - SG-SS-01
+  - TW-SS-01
+  - HK-SS-05
+  - HK-SS-06
+rules:
+- DOMAIN-SUFFIX,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,auto

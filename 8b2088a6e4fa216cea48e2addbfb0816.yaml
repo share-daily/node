@@ -1,0 +1,31 @@
+# node-pool-speed-v1 fast
+mode: rule
+proxies:
+- name: HK-ANYTLS-01
+  type: anytls
+  server: 177.2.20.245
+  port: 35754
+  udp: true
+  password: f3153267-c42e-44fc-ae94-b625701af006
+  client-fingerprint: chrome
+  sni: www.lamer.com
+  skip-cert-verify: true
+- name: KR-ANYTLS-01
+  type: anytls
+  server: 177.2.20.245
+  port: 36779
+  udp: true
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  client-fingerprint: random
+  sni: www.lamer.com
+  skip-cert-verify: true
+proxy-groups:
+- name: auto
+  type: select
+  proxies:
+  - HK-ANYTLS-01
+  - KR-ANYTLS-01
+rules:
+- DOMAIN-SUFFIX,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,auto

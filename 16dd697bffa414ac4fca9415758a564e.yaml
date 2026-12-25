@@ -1,0 +1,21 @@
+# node-pool-speed-v1 fast
+mode: rule
+proxies:
+- name: TW-ANYTLS-01
+  type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  udp: true
+  password: 2902c46c8493
+  client-fingerprint: chrome
+  sni: rtifgjdr.df6h451rh.xin
+  skip-cert-verify: true
+proxy-groups:
+- name: auto
+  type: select
+  proxies:
+  - TW-ANYTLS-01
+rules:
+- DOMAIN-SUFFIX,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,auto
